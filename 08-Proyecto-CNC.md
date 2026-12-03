@@ -65,6 +65,21 @@ La CNC de referencia utiliza diferentes mecanismos dependiendo del eje:
 
 El eje X utiliza una banda porque permite realizar movimientos rápidos en una estructura ligera. El eje Y utiliza un husillo para obtener un movimiento más controlado y estable. Finalmente, el eje Z utiliza un sistema de piñón y cremallera para subir y bajar la herramienta.
 
+<figure>
+  <img src="{{ '/assets/img/08-cnc/banda-gt2-referencia.webp' | relative_url }}" alt="Ejemplo de transmisión por banda dentada GT2" loading="lazy" style="display:block;max-width:100%;width:480px;height:auto;margin:0 auto;">
+  <figcaption>Ejemplo de un mecanismo de transmisión por banda dentada. Imagen de referencia. Fuente: <a href="https://www.systeal.com/en/pulleys-and-belts/1386-stepper-motor-timing-belt-gt2.html">Systéal</a>.</figcaption>
+</figure>
+
+<figure>
+  <img src="{{ '/assets/img/08-cnc/husillo-referencia.webp' | relative_url }}" alt="Husillo con tuerca de latón" loading="lazy" style="display:block;max-width:100%;width:480px;height:auto;margin:0 auto;">
+  <figcaption>Husillo y tuerca empleados como mecanismo de desplazamiento lineal. Imagen de referencia. Fuente: <a href="https://www.ddbearing.com/tr8-t8-trapezoidal-lead-screw.html">DD Bearing</a>.</figcaption>
+</figure>
+
+<figure>
+  <img src="{{ '/assets/img/08-cnc/pinon-cremallera-referencia.webp' | relative_url }}" alt="Piñones y cremallera" loading="lazy" style="display:block;max-width:100%;width:480px;height:auto;margin:0 auto;">
+  <figcaption>Ejemplo de los componentes de un mecanismo de piñón y cremallera. Imagen de referencia. Fuente: <a href="https://leadrack-taizhou.en.made-in-china.com/product/vSeJojVxLBUX/China-CNC-Gear-Rack-for-CNC-Machines.html">Leadrack</a>.</figcaption>
+</figure>
+
 ---
 
 ## Adaptación del lápiz 3D
@@ -78,6 +93,11 @@ A diferencia de un lápiz normal, el lápiz 3D deposita filamento, por lo que se
 En nuestro proyecto cada capa tendrá aproximadamente **1 mm de altura**, por lo que después de terminar una vuelta de la figura el eje Z deberá subir 1 mm antes de comenzar la siguiente.
 
 De esta forma, la CNC no solamente dibujará una trayectoria, sino que irá formando una figura mediante varias capas de filamento.
+
+<figure>
+  <img src="{{ '/assets/img/08-cnc/lapiz-3d-referencia.webp' | relative_url }}" alt="Lápiz 3D con filamento y accesorios" loading="lazy" style="display:block;max-width:100%;width:480px;height:auto;margin:0 auto;">
+  <figcaption>Ejemplo de un lápiz 3D y su filamento. Imagen de referencia. Fuente: <a href="https://makerbazar.in/products/3d-pen-with-filament">MakerBazar</a>.</figcaption>
+</figure>
 
 ---
 
@@ -94,6 +114,11 @@ Es importante diferenciar entre las guías y los mecanismos de transmisión:
 
 Esta estructura permite que los tres ejes puedan trabajar de manera independiente y posteriormente coordinarse mediante el programa de control.
 
+<figure>
+  <img src="{{ '/assets/img/08-cnc/perfil-2020-referencia.webp' | relative_url }}" alt="Perfil estructural de aluminio 2020" loading="lazy" style="display:block;max-width:100%;width:480px;height:auto;margin:0 auto;">
+  <figcaption>Detalle de un perfil de aluminio 2020. Imagen de referencia. Fuente: <a href="https://www.impactocnc.com/perfil-estrutural-de-aluminio-fosco-v-slot-2020-400mm">Impacto CNC</a>.</figcaption>
+</figure>
+
 ---
 
 # Hardware
@@ -109,6 +134,11 @@ Los **drivers A4988** se encargan de controlar los motores paso a paso y permite
 Los motores NEMA 17 se conectan a las salidas correspondientes de cada eje y son los encargados de realizar físicamente los movimientos de la CNC.
 
 La alimentación de los motores se realiza mediante una fuente externa, mientras que el Arduino se conecta a la computadora mediante un cable USB para cargar GRBL y comunicarse con el software de control.
+
+<figure>
+  <img src="{{ '/assets/img/08-cnc/cnc-shield-referencia.webp' | relative_url }}" alt="Placa CNC Shield V3" loading="lazy" style="display:block;max-width:100%;width:480px;height:auto;margin:0 auto;">
+  <figcaption>Vista de una CNC Shield V3 para identificar sus conectores y los espacios para los drivers. Imagen de referencia. Fuente: <a href="https://www.electrokit.com/en/cnc-shield-v3-for-arduino-uno-r3/r4-incl-4x-a4988-stepper-motor-driver">Electrokit</a>.</figcaption>
+</figure>
 
 ---
 
@@ -131,6 +161,11 @@ Después se instala la librería de GRBL y se abre el ejemplo:
 `Archivo → Ejemplos → grbl → GrblUpload`
 
 Finalmente se carga el programa al Arduino.
+
+<figure>
+  <img src="{{ '/assets/img/08-cnc/arduino-ide-referencia.webp' | relative_url }}" alt="Vista general de Arduino IDE 2" loading="lazy" style="display:block;max-width:100%;width:480px;height:auto;margin:0 auto;">
+  <figcaption>Interfaz de Arduino IDE 2; la imagen ilustra el entorno de programación. Imagen de referencia. Fuente: <a href="https://docs.arduino.cc/software/ide-v2/tutorials/getting-started-ide-v2/">Arduino</a>.</figcaption>
+</figure>
 
 ---
 
