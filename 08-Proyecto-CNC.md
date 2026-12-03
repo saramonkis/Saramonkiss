@@ -160,3 +160,73 @@ Este programa permite:
 Antes de comenzar con la impresión se realizan movimientos pequeños de prueba en los tres ejes para comprobar que X, Y y Z funcionen correctamente.
 
 Posteriormente se utilizará este programa para cargar la trayectoria que seguirá el **lápiz 3D** y realizar las pruebas de impresión.
+
+## Pruebas de funcionamiento
+
+Durante las pruebas se revisó la comunicación entre la computadora y el Arduino, el movimiento de los motores y la respuesta de la CNC a las instrucciones G-code. Primero se trabajó con movimientos individuales y después con trayectorias para comprobar la coordinación de los ejes.
+
+### Conexión con OpenBuilds CONTROL
+
+Se conectó el Arduino UNO mediante USB y se seleccionó el puerto correspondiente en OpenBuilds CONTROL. El programa reconoció el firmware GRBL 1.1h, lo que permitió establecer la comunicación con la CNC.
+
+Durante las primeras pruebas aparecieron dificultades de conexión y un mensaje de formato incorrecto de comando. Por ello, se revisó la comunicación y la forma de introducir las instrucciones antes de continuar.
+
+> **Colocar aquí la captura de OpenBuilds CONTROL mostrando la conexión con GRBL.**
+
+### Pruebas de movimiento de los motores
+
+Desde los controles manuales de OpenBuilds CONTROL se probaron los movimientos positivos y negativos de los ejes X, Y y Z. Estas pruebas permitieron revisar el sentido de giro y comprobar el desplazamiento de cada mecanismo.
+
+Al principio algunos motores solamente vibraban. Se revisaron las conexiones de las bobinas, identificadas en los motores utilizados como negro-verde y rojo-azul. También se detectó un problema de contacto en uno de los drivers, ya que el motor respondía al presionarlo.
+
+Después de los ajustes realizados se consiguió que los motores movieran los ejes en el sentido correspondiente.
+
+> **Colocar aquí las fotografías de las conexiones y de las pruebas de movimiento de los ejes.**
+
+### Pruebas con G-code
+
+Para revisar la respuesta a instrucciones de movimiento se trabajó con comandos G-code enviados desde OpenBuilds CONTROL. Uno de los comandos de prueba fue:
+
+```gcode
+G21
+G91
+G1 X5 F30
+```
+
+`G21` establece las unidades en milímetros, `G91` indica que los movimientos son relativos a la posición actual y `G1 X5 F30` solicita un desplazamiento de 5 mm en X con una velocidad de avance de 30 mm/min.
+
+Este tipo de prueba permite revisar un eje de manera individual antes de ejecutar una trayectoria completa.
+
+> **Colocar aquí la captura de la consola de OpenBuilds con los comandos G-code y una fotografía del movimiento de la CNC.**
+
+### Trayectoria de prueba
+
+También se preparó un código para recorrer un cuadrado de 10 × 10 mm y regresar al punto inicial. Esta trayectoria sirve para comprobar movimientos consecutivos de los ejes X y Y, sin activar la deposición de filamento.
+
+```gcode
+G21
+G91
+G1 X10 F60
+G1 Y10
+G1 X-10
+G1 Y-10
+G90
+```
+
+Cada instrucción desplaza uno de los ejes para formar un lado del cuadrado. Al terminar, `G90` restablece el modo de coordenadas absolutas.
+
+> **Colocar aquí la captura de la trayectoria o del archivo G-code en OpenBuilds CONTROL.**
+
+## Resultados
+
+La CNC sí funcionó: se logró establecer la comunicación con OpenBuilds CONTROL y obtener movimiento en los ejes mediante el sistema de control.
+
+Las pruebas permitieron identificar dificultades de conexión, vibración de los motores y contacto de los drivers. Revisar cada eje por separado ayudó a localizar estos problemas y realizar los ajustes necesarios para continuar con el funcionamiento de la máquina.
+
+> **Colocar aquí una fotografía de la CNC completa y las fotografías del resultado final obtenido.**
+
+## Conclusión
+
+Con este proyecto logramos poner en funcionamiento la CNC y controlar el movimiento de sus ejes mediante OpenBuilds CONTROL y GRBL. Las pruebas con instrucciones G-code nos ayudaron a entender cómo una orden enviada desde la computadora se convierte en un movimiento físico.
+
+Aunque durante el proceso tuvimos problemas con las conexiones y los motores, pudimos realizar ajustes y conseguir que la máquina funcionara. Aprendimos que el armado mecánico, las conexiones eléctricas y la configuración del software deben trabajar en conjunto para obtener el movimiento esperado.
