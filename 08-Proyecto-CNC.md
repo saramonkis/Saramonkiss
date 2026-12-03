@@ -259,12 +259,29 @@ La fotografía del apartado «Conexión con OpenBuilds CONTROL» muestra el arch
 La CNC sí funcionó: se logró establecer la comunicación con OpenBuilds CONTROL y obtener movimiento en los ejes mediante el sistema de control.
 
 Las pruebas permitieron identificar dificultades de conexión, vibración de los motores y contacto de los drivers. Revisar cada eje por separado ayudó a localizar estos problemas y realizar los ajustes necesarios para continuar con el funcionamiento de la máquina.
-** Video de la Cnc Funcionando**
+### Primera evidencia: movimiento de la CNC en los tres ejes
 
-- [Movimiento de la cnc en los tres ejes](assets/videos/08-cnc/Proeycto cnc.mp4).
+<video controls preload="metadata" style="width:100%;height:auto;">
+  <source src="{{ '/assets/videos/08-cnc/Proeycto%20cnc.mp4' | relative_url }}" type="video/mp4">
+  Tu navegador no permite reproducir este video.
+</video>
 
-** Foto de la impresion**
-![Cuadrado](assets/img/08-cnc/foto evidencia proyecto .jpeg)
+[Ver o descargar la primera evidencia]({{ '/assets/videos/08-cnc/Proeycto%20cnc.mp4' | relative_url }})
+
+### Segunda evidencia: funcionamiento de la CNC
+
+Segundo video de evidencia del funcionamiento del proyecto.
+
+<video controls preload="metadata" style="width:100%;height:auto;">
+  <source src="{{ '/assets/videos/08-cnc/segunda-evidencia-cnc.mp4' | relative_url }}" type="video/mp4">
+  Tu navegador no permite reproducir este video.
+</video>
+
+[Ver o descargar la segunda evidencia]({{ '/assets/videos/08-cnc/segunda-evidencia-cnc.mp4' | relative_url }})
+
+### Fotografía de la impresión
+
+![Cuadrado impreso como evidencia del proyecto]({{ '/assets/img/08-cnc/foto%20evidencia%20proyecto%20.jpeg' | relative_url }})
 
 
 
