@@ -222,8 +222,15 @@ Cada instrucción desplaza uno de los ejes para formar un lado del cuadrado. Al 
 La CNC sí funcionó: se logró establecer la comunicación con OpenBuilds CONTROL y obtener movimiento en los ejes mediante el sistema de control.
 
 Las pruebas permitieron identificar dificultades de conexión, vibración de los motores y contacto de los drivers. Revisar cada eje por separado ayudó a localizar estos problemas y realizar los ajustes necesarios para continuar con el funcionamiento de la máquina.
+** Video de la Cnc Funcionando**
 
-> **Colocar aquí una fotografía de la CNC completa y las fotografías del resultado final obtenido.**
+- [Movimiento de la cnc en los tres ejes](assets/videos/08-cnc/Proeycto cnc.mp4).
+
+** Foto de la impresion**
+![Cuadrado](assets/img/08-cnc/foto evidencia proyecto .jpeg)
+
+
+
 
 ## Conclusión
 
