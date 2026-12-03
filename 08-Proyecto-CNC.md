@@ -45,9 +45,9 @@ Para realizar la CNC se utilizarán los siguientes materiales y componentes:
 
 ### Imágenes de los materiales
 
-> **Espacio para fotografías de los materiales utilizados**
+![Materiales para la CNC con lápiz 3D]({{ '/assets/img/08-cnc/materiales-cnc.webp' | relative_url }})
 
-<!-- Agregar aquí una o varias fotografías de los materiales -->
+*Imágenes ilustrativas de los materiales utilizados en el proyecto.*
 
 ---
 
@@ -171,7 +171,9 @@ Se conectó el Arduino UNO mediante USB y se seleccionó el puerto correspondien
 
 Durante las primeras pruebas aparecieron dificultades de conexión y un mensaje de formato incorrecto de comando. Por ello, se revisó la comunicación y la forma de introducir las instrucciones antes de continuar.
 
-> **Colocar aquí la captura de OpenBuilds CONTROL mostrando la conexión con GRBL.**
+![OpenBuilds CONTROL conectado a la CNC con el archivo CUADRADO PRUEBA.nc cargado]({{ '/assets/img/08-cnc/openbuilds-cnc.webp' | relative_url }})
+
+*OpenBuilds CONTROL conectado al puerto COM6 con el archivo CUADRADO PRUEBA.nc cargado. La interfaz muestra los controles de los ejes X, Y y Z y el estado del controlador.*
 
 ### Pruebas de movimiento de los motores
 
@@ -215,7 +217,7 @@ G90
 
 Cada instrucción desplaza uno de los ejes para formar un lado del cuadrado. Al terminar, `G90` restablece el modo de coordenadas absolutas.
 
-> **Colocar aquí la captura de la trayectoria o del archivo G-code en OpenBuilds CONTROL.**
+La fotografía del apartado «Conexión con OpenBuilds CONTROL» muestra el archivo CUADRADO PRUEBA.nc cargado en el programa.
 
 ## Resultados
 
